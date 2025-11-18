@@ -1,0 +1,25 @@
+# Godot
+.godot/
+.import/
+export-templates/
+*.import
+*.translation
+*.remap
+*.tmp
+*.log
+
+# Builds / exports (keep binaries out of git)
+build/
+dist/
+bin/
+exports/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,21 +1,15 @@
-cat > README.md << 'EOF'
-
 # Escape from University — Demo
 
-A short demo built with Godot 4.  
-This is **only a demo**: intro story, one classroom puzzle (code: `0237`), and a “To Be Continued…” ending.
+A short **demo** built with **Godot 4**.  
+This build includes a brief intro sequence and a simple interactive classroom scene (with hotspots and a keypad door code: `0237`).
 
 ## Run
+- Requirement: **Godot 4.5+**
+- Start scene: `scenes/Menu.tscn`
+  - Flow: **Menu → StoryIntro → Level1**
+- Controls:
+  - Continue / Interact: **Left Click / Enter / Space**
+  - Close keypad: **✕**
+  - Toggle hotspot debug (Level1): **H**
 
-- Open with **Godot 4.5+**
-- Start scene: `scenes/MainMenu.tscn`
-
-## Controls
-
-Left Click / Enter / Space — interact & continue  
-H (in Level1) — toggle hotspot debug
-
-## License
-
-Code: MIT (adjust if you prefer)
-EOF
+## Project layout (from this repo)
