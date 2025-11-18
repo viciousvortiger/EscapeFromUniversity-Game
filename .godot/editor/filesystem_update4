@@ -1,0 +1,8 @@
+res://scenes/Level1.tscn
+res://scenes/Level1.gd
+res://scenes/StoryIntro.tscn
+res://scenes/story_intro.gd
+res://scenes/ToBeContinued.tscn
+res://scenes/ToBeContinued.gd
+res://scenes/MainMenu.gd
+res://scenes/Menu.tscn
